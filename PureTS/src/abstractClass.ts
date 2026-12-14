@@ -25,9 +25,9 @@ class Instagram2 extends TakePhoto {
   }
 }
 
-const pks = new Instagram2("test", "Test", 3)
+const pks = new Instagram2("test", "Test", 3);
 console.log(pks.getReelTime());
- 
+
 //   Concept	                   Meaning
 
 // abstract class   -->	Cannot create its direct object
