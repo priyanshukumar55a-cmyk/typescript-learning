@@ -21,7 +21,7 @@ class Instagram implements TakePhoto, Story {
     }
 }
 
-class Youtubr implements TakePhoto {
+class Youtube implements TakePhoto {
   constructor(
     public cameraMode: string,
     public filter: string,
@@ -29,3 +29,5 @@ class Youtubr implements TakePhoto {
     public short: string,
   ) {}
 }
+
+export {}
